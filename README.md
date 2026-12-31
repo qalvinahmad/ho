@@ -6,6 +6,8 @@
 
 > A prototype with sample data. There are no workers, payments, accounts or server yet.
 
+**[Live demo](https://ho-xi-gold.vercel.app)**
+
 ## Features
 
 - Checklists for rooms, used goods, queues and documents
